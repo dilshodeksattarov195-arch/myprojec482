@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "routerppdate",
+        "uuid": 3346526,
+        "checksum": "egau33"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
